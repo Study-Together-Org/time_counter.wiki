@@ -1,0 +1,1 @@
+Read https://github.com/Study-Together-Org/time_counter/issues/47
